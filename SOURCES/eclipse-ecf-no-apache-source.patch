@@ -1,0 +1,35 @@
+--- releng/features/org.eclipse.ecf.filetransfer.httpclient4.feature/feature.xml.orig	2014-03-19 15:40:59.856504656 +0000
++++ releng/features/org.eclipse.ecf.filetransfer.httpclient4.feature/feature.xml	2014-03-19 15:41:23.653503134 +0000
+@@ -62,32 +62,4 @@
+          version="0.0.0"
+          unpack="false"/>
+ 
+-   <plugin
+-         id="org.apache.commons.codec.source"
+-         download-size="0"
+-         install-size="0"
+-         version="0.0.0"
+-         unpack="false"/>
+-
+-   <plugin
+-         id="org.apache.commons.logging.source"
+-         download-size="0"
+-         install-size="0"
+-         version="0.0.0"
+-         unpack="false"/>
+-
+-   <plugin
+-         id="org.apache.httpcomponents.httpclient.source"
+-         download-size="0"
+-         install-size="0"
+-         version="0.0.0"
+-         unpack="false"/>
+-
+-   <plugin
+-         id="org.apache.httpcomponents.httpcore.source"
+-         download-size="0"
+-         install-size="0"
+-         version="0.0.0"
+-         unpack="false"/>
+-
+ </feature>
